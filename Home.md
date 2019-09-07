@@ -1,4 +1,3 @@
-# Phonebook demo app 
 ### development documentation
 
 [Requirements](/CliffCrerar/phone-book-demo/wiki/Requirements)
