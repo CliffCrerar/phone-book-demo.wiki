@@ -1,5 +1,3 @@
-# Requirements
-
 * Create a simple phone book application in Angular
 
 * Build a creative user interface using modern web tools and technologies.
