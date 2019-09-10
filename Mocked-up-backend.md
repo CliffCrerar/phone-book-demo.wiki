@@ -1,6 +1,1 @@
-The backend uses a GitHub gist as a data source.
-
-```
-
-```
-
+Mocked up backed abandoned fir real backend using express.js and MongoDB.
