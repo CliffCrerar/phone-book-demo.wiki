@@ -7,6 +7,8 @@
 * Google Chrome (with Augury)
 * Mac terminal
 
-#### Wiki Index
+#### Hosting information
 
-[Requirements](Requirements)
+* Application front end and web server are hosted with [Zeit](https://zeit.co/).
+
+* MongoDB is hosted with Mongo Atlas (https://zeit.co/dashboard).
