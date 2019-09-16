@@ -29,4 +29,6 @@ This [front end framework](https://akveo.github.io/nebular/) is good for quickly
 
 ## MEAN Stack Cloud application
 
+![mean stack](https://www.chromeinfotech.net/blog/wp-content/uploads/2019/01/v3-MEAN-Stack-Modern-approach.png) 
+
 All the components that defines this application qualifies that is it is a fully [MEAN](http://meanjs.org) stacked application. (JavaScript for the win) It all runs and deploys seamlessly to the cloud in one easy command `now`.
