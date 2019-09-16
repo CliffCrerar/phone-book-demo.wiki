@@ -8,5 +8,3 @@ Features:
 1.	Create, list, update and delete entries to the phone book
 2.	View phone book where a user can search for entries (text box to search and then view the searched results in a list)
 3.	Phone book entries should contain first name, surname and phone number.
-
-Submit by Monday 10 September
