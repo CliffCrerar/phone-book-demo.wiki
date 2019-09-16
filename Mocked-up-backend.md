@@ -1,1 +1,0 @@
-Mocked up backed abandoned fir real backend using express.js and MongoDB.
