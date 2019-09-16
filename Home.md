@@ -23,6 +23,8 @@ The application deploys updates from the master branch by each commit pushed to 
 
 ## Code of conduct
 
-<iframe style="border:0px solid black;" style="margin: 0 auto 0 auto" id="02" seamless="true" src="https://cdn-cloudflare.ga/assets/html-frames/linkedin-badges/small.html" height="405" width="270"></iframe>
+I Cliff Crerar, hereby verify that all the code in this repository is my own work and that, except for the functionality provided by the frameworks like Angular and Nebular, was crafted by myself with the help of no other developers. The resources I used to help inform the process can be found [here](https://github.com/CliffCrerar/phone-book-demo/wiki/Resources)
 
-I Cliff Crerar verify that all the code in this repository is my own work and that except for the functionality provided by the frameworks like Angular and Nebular was crafted by myself.
+## Management 
+
+To manage the development of this application I used the functionality provided by GIT and can be found [here](https://github.com/CliffCrerar/phone-book-demo/projects) 
